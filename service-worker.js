@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "raghav-learning-";
-const CACHE_NAME = `${CACHE_PREFIX}shell-v8`;
+const CACHE_NAME = `${CACHE_PREFIX}shell-v9`;
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -8,7 +8,7 @@ const APP_SHELL = [
   "./apple-touch-icon.png",
   "./apple-touch-icon-precomposed.png",
   "./english-module.css?v=20260925-2",
-  "./english-module.js?v=20261027-1",
+  "./english-module.js?v=20261101-1",
   "./manifest.webmanifest",
   "./icons/app-icon.svg",
   "./icons/apple-touch-icon.png",

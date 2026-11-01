@@ -383,9 +383,9 @@
     {
       id: "th",
       topic: "ch-th-wh",
-      title: "TH Digraph",
+      title: "TH as in Thin",
       sound: "th as in thin",
-      pickerLabel: "Start & end",
+      pickerLabel: "Like thin",
       sample: "thin",
       tip: "Rest your tongue gently between your teeth and blow softly. Listen for th at the start of thin and at the end of moth.",
       color: "#158d76",
@@ -396,7 +396,43 @@
         ["thank", "🙏", "I thank you for your help."],
         ["think", "🤔", "I think before I answer."],
         ["moth", "🦋", "A moth flies near the lamp."],
-        ["math", "🧮", "We count and add in math."]
+        ["math", "🧮", "We count and add in math."],
+        ["bath", "🛁", "I have a warm bath."],
+        ["path", "🚶🛤️", "We walk along the path."],
+        ["tooth", "🦷", "I brush each tooth."],
+        ["teeth", "🦷🦷", "I brush my teeth."],
+        ["cloth", "🧽", "I wipe the table with a cloth."],
+        ["both", "🧦🧦", "Both socks are blue."],
+        ["thumb", "👍", "I lift my thumb."],
+        ["three", "3️⃣", "I see three ducks."],
+        ["throw", "🤾", "I throw a soft ball."],
+        ["thorn", "🌹", "A rose has a sharp thorn."],
+        ["thread", "🧵", "The thread is on the spool."],
+        ["month", "📅", "A month has many days."]
+      ])
+    },
+    {
+      id: "th-voiced",
+      pattern: "th",
+      topic: "ch-th-wh",
+      title: "TH as in This",
+      sound: "the buzzing th in this",
+      pickerLabel: "Like this",
+      sample: "this",
+      tip: "Keep your tongue gently between your front teeth and turn your voice on. Feel the gentle buzz when you say this and mother.",
+      color: "#d67a24",
+      questionTypes: ["sound", "pattern"],
+      words: makeWords("th", [
+        ["this", "👉☕", "This cup is near me."],
+        ["that", "👉🪁", "That kite is far away."],
+        ["these", "👉☕☕", "These two cups are near me."],
+        ["those", "👉🪁🪁", "Those two kites are far away."],
+        ["them", "👧👦📚", "I give them two books."],
+        ["then", "🍽️➡️🛝", "We eat, then we play."],
+        ["mother", "👩🤗", "My mother gives me a hug."],
+        ["father", "👨📖", "My father reads a book."],
+        ["brother", "👦🧸", "My brother plays with me."],
+        ["other", "👟👟", "The other shoe is blue."]
       ])
     },
     {
@@ -511,6 +547,12 @@
     { id: "ch-th-wh-4", category: "ch-th-wh", text: "Thank you for helping me with math.", targets: ["Thank", "math"], emoji: "🙏🧮" },
     { id: "ch-th-wh-5", category: "ch-th-wh", text: "The wheel turns while we ride.", targets: ["wheel", "while"], emoji: "🛞🚲" },
     { id: "ch-th-wh-6", category: "ch-th-wh", text: "The whale swims in the sea.", targets: ["whale"], emoji: "🐋🌊" },
+    { id: "ch-th-wh-7", category: "ch-th-wh", text: "Three moths rest on the path.", targets: ["Three", "moths", "path"], emoji: "3️⃣🦋🛤️" },
+    { id: "ch-th-wh-8", category: "ch-th-wh", text: "I brush my teeth after a bath.", targets: ["teeth", "bath"], emoji: "🪥🦷🛁" },
+    { id: "ch-th-wh-9", category: "ch-th-wh", text: "This is my mother, and that is my father.", targets: ["This", "mother", "that", "father"], emoji: "👩👨" },
+    { id: "ch-th-wh-10", category: "ch-th-wh", text: "My brother has these books and those toys.", targets: ["brother", "these", "those"], emoji: "👦📚🧸" },
+    { id: "ch-th-wh-11", category: "ch-th-wh", text: "We help them, then we play.", targets: ["them", "then"], emoji: "🤝🛝" },
+    { id: "ch-th-wh-12", category: "ch-th-wh", text: "The other shoe is blue.", targets: ["other"], emoji: "👟💙" },
     { id: "ck-1", category: "ck", text: "The sack is full of toys.", targets: ["sack"], emoji: "🧸🪀" },
     { id: "ck-2", category: "ck", text: "The deck is wet.", targets: ["deck"], emoji: "🛳️💧" },
     { id: "ck-3", category: "ck", text: "Rick went to pick a ball.", targets: ["Rick", "pick"], emoji: "🧒🏀" },
@@ -545,7 +587,7 @@
     { id: "vowels", label: "🌈 Long vowel sounds", readLabel: "🌈 Long vowels", description: "Two letters can team up to make one long vowel sound." },
     { id: "digraphs", label: "🧩 Vowel digraphs", readLabel: "🧩 Vowel digraphs", description: "Explore short and long oo, then practise oi, oy, ou, and ow as in cow." },
     { id: "sh-ph", label: "🐚 SH & PH digraphs", readLabel: "🐚 SH & PH", description: "Practise sh at the beginning and end of words, then learn how ph makes the /f/ sound." },
-    { id: "ch-th-wh", label: "🐣 CH, TH & WH digraphs", readLabel: "🐣 CH, TH & WH", description: "Read ch at the beginning and end of words, then try th as in thin and wh as in wheel." },
+    { id: "ch-th-wh", label: "🐣 CH, TH & WH digraphs", readLabel: "🐣 CH, TH & WH", description: "Read ch at the beginning and end of words, try th as in thin and this, then wh as in wheel." },
     { id: "ck", label: "🚀 CK word families", readLabel: "🚀 CK families", description: "Read words that end with the strong /k/ sound." }
   ];
 
@@ -908,6 +950,9 @@
   }
 
   function buildEnglishQuestion(target, type) {
+    // Some words have no unambiguous picture or sentence-completion clue.
+    const allowedTypes = target.group.questionTypes;
+    if (allowedTypes && !allowedTypes.includes(type)) type = allowedTypes[0];
     if (type === "picture") {
       return {
         target,
@@ -1387,6 +1432,10 @@
     const seenIds = new Set();
     const seenGroupIds = new Set();
     soundGroups.forEach((group) => {
+      if (group.questionTypes && (!Array.isArray(group.questionTypes) || !group.questionTypes.length ||
+        group.questionTypes.some((type) => !["picture", "pattern", "sound", "sentence"].includes(type)))) {
+        errors.push(group.id + " has unsupported question types");
+      }
       if (seenGroupIds.has(group.id)) errors.push(`Duplicate English sound group: ${group.id}`);
       if (!topics.some((topic) => topic.id === group.topic)) errors.push(`Unknown topic for ${group.id}`);
       if (group.words.length < 3) errors.push(`${group.id} needs at least three words`);

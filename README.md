@@ -11,9 +11,8 @@ The installation page displays the existing Learning artwork without loading
 lesson code or saved progress. Apple icons and the manifest use relative
 paths so installation works at the GitHub Pages project path as well as
 locally. PNG icons are opaque, and conventional Apple filenames provide
-fallbacks. The offline shell is version 8; activation replaces older Learning
-caches while keeping saved progress and unrelated caches. Native home-screen
-appearance still needs a device check.
+fallbacks. The offline shell is version 9; activation replaces older Learning
+caches while keeping saved progress and unrelated caches.
 
 The dependency-free learning app and worksheet library from the original DPS
 folder are consolidated here. One **English Lessons** tab contains a single
@@ -28,6 +27,13 @@ worksheet adds 31 words and eight reading sentences to the same reading cards,
 audio, practice, mixed quiz, and revision activities. Pictures remain hidden
 until the learner chooses to reveal them, and existing browser progress is
 preserved.
+
+The TH lessons now contain 29 words: 19 with the quiet sound in **thin** and
+10 with the buzzing sound in **this**. The latest expansion adds 22 words,
+including **bath**, **path**, **tooth**, **teeth**, **thumb**, **three**, **this**,
+**that**, **mother** and **father**, plus six reading sentences. Each group has
+its own pronunciation tip. The buzzing-TH group uses listening and missing-letter
+questions so pronouns do not produce ambiguous picture or sentence answers.
 
 ```bash
 npm run dev
