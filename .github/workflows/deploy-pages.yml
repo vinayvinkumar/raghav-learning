@@ -37,6 +37,9 @@ jobs:
         with:
           node-version: 22
 
+      - name: Check English lessons
+        run: npm test
+
       - name: Build Learning Hub
         run: npm run build
 

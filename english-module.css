@@ -632,6 +632,40 @@
   cursor: pointer;
 }
 
+.english-sound-comparisons {
+  margin: 0 0 22px;
+  color: #4f5062;
+  font-size: 14px;
+  text-align: left;
+}
+
+.english-comparison-pairs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.english-pattern-listen {
+  margin-bottom: 12px;
+}
+
+.english-parent-cue {
+  max-width: 680px;
+  margin: 0 auto 18px;
+  color: #626276;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.english-parent-cue summary {
+  cursor: pointer;
+}
+
+.english-parent-cue p {
+  margin: 8px 0 0;
+}
+
 .english-big-word {
   margin: 0;
   color: var(--english-ink);

@@ -522,6 +522,769 @@
     }
   ];
 
+  // Original word cards for Magic e and LL/SS worksheet topics.
+  soundGroups.push(...[
+  {
+    "id": "a-e",
+    "pattern": "a-e",
+    "topic": "magic-e",
+    "title": "Magic e: Long A",
+    "sound": "long a, as in cake",
+    "sample": "cake",
+    "tip": "The final e stays silent in these words. It helps a say its name. Compare cap with cape and tap with tape. This is a useful pattern, not a rule for every word ending in e.",
+    "color": "#725de8",
+    "questionTypes": [
+      "sound",
+      "pattern"
+    ],
+    "words": [
+      {
+        "id": "a-e:bake",
+        "pattern": "a-e",
+        "word": "bake",
+        "emoji": "🧑‍🍳",
+        "sentence": "We bake a cake."
+      },
+      {
+        "id": "a-e:cake",
+        "pattern": "a-e",
+        "word": "cake",
+        "emoji": "🎂",
+        "sentence": "The cake is on a plate."
+      },
+      {
+        "id": "a-e:fake",
+        "pattern": "a-e",
+        "word": "fake",
+        "emoji": "🎭",
+        "sentence": "The toy has a fake gem."
+      },
+      {
+        "id": "a-e:make",
+        "pattern": "a-e",
+        "word": "make",
+        "emoji": "🧱",
+        "sentence": "We make a tall tower."
+      },
+      {
+        "id": "a-e:rake",
+        "pattern": "a-e",
+        "word": "rake",
+        "emoji": "🍂",
+        "sentence": "Use a rake to gather leaves."
+      },
+      {
+        "id": "a-e:take",
+        "pattern": "a-e",
+        "word": "take",
+        "emoji": "🤲",
+        "sentence": "Take a pencil from the box."
+      },
+      {
+        "id": "a-e:wake",
+        "pattern": "a-e",
+        "word": "wake",
+        "emoji": "🌅",
+        "sentence": "I wake when the sun rises."
+      },
+      {
+        "id": "a-e:game",
+        "pattern": "a-e",
+        "word": "game",
+        "emoji": "🎲",
+        "sentence": "We play a fun game."
+      },
+      {
+        "id": "a-e:name",
+        "pattern": "a-e",
+        "word": "name",
+        "emoji": "📛",
+        "sentence": "Write your name on the card."
+      },
+      {
+        "id": "a-e:same",
+        "pattern": "a-e",
+        "word": "same",
+        "emoji": "👟👟",
+        "sentence": "These shoes are the same size."
+      },
+      {
+        "id": "a-e:tame",
+        "pattern": "a-e",
+        "word": "tame",
+        "emoji": "🐇",
+        "sentence": "The tame rabbit lets us pet it."
+      },
+      {
+        "id": "a-e:cape",
+        "pattern": "a-e",
+        "word": "cape",
+        "emoji": "🦸",
+        "sentence": "The hero wears a cape."
+      },
+      {
+        "id": "a-e:tape",
+        "pattern": "a-e",
+        "word": "tape",
+        "emoji": "📦",
+        "sentence": "Put tape on the box."
+      },
+      {
+        "id": "a-e:cane",
+        "pattern": "a-e",
+        "word": "cane",
+        "emoji": "🦯",
+        "sentence": "A cane helps him walk."
+      },
+      {
+        "id": "a-e:lane",
+        "pattern": "a-e",
+        "word": "lane",
+        "emoji": "🛣️",
+        "sentence": "Stay in your lane on the road."
+      },
+      {
+        "id": "a-e:mane",
+        "pattern": "a-e",
+        "word": "mane",
+        "emoji": "🦁",
+        "sentence": "The lion has a thick mane."
+      },
+      {
+        "id": "a-e:male",
+        "pattern": "a-e",
+        "word": "male",
+        "emoji": "🦁",
+        "sentence": "The male lion has a mane."
+      },
+      {
+        "id": "a-e:pale",
+        "pattern": "a-e",
+        "word": "pale",
+        "emoji": "🌕",
+        "sentence": "The moon looks pale tonight."
+      },
+      {
+        "id": "a-e:sale",
+        "pattern": "a-e",
+        "word": "sale",
+        "emoji": "🏷️",
+        "sentence": "The books are on sale."
+      },
+      {
+        "id": "a-e:tale",
+        "pattern": "a-e",
+        "word": "tale",
+        "emoji": "📖",
+        "sentence": "Tell me a tale about a fox."
+      }
+    ],
+    "contrastPairs": [
+      [
+        "cap",
+        "cape"
+      ],
+      [
+        "tap",
+        "tape"
+      ],
+      [
+        "can",
+        "cane"
+      ]
+    ]
+  },
+  {
+    "id": "i-e",
+    "pattern": "i-e",
+    "topic": "magic-e",
+    "title": "Magic e: Long I",
+    "sound": "long i, as in bike",
+    "sample": "bike",
+    "tip": "The final e stays silent in these words. It helps i say its name. Compare bit with bite and rip with ripe. Listen to how the vowel changes.",
+    "color": "#ee5675",
+    "questionTypes": [
+      "sound",
+      "pattern"
+    ],
+    "words": [
+      {
+        "id": "i-e:ride",
+        "pattern": "i-e",
+        "word": "ride",
+        "emoji": "🚲",
+        "sentence": "I ride my bike."
+      },
+      {
+        "id": "i-e:side",
+        "pattern": "i-e",
+        "word": "side",
+        "emoji": "↔️",
+        "sentence": "Stand by my side."
+      },
+      {
+        "id": "i-e:wide",
+        "pattern": "i-e",
+        "word": "wide",
+        "emoji": "↔️",
+        "sentence": "The gate is wide."
+      },
+      {
+        "id": "i-e:life",
+        "pattern": "i-e",
+        "word": "life",
+        "emoji": "🌱",
+        "sentence": "A plant needs water for life."
+      },
+      {
+        "id": "i-e:wife",
+        "pattern": "i-e",
+        "word": "wife",
+        "emoji": "👩",
+        "sentence": "The farmer and his wife grow rice."
+      },
+      {
+        "id": "i-e:bike",
+        "pattern": "i-e",
+        "word": "bike",
+        "emoji": "🚲",
+        "sentence": "My bike has two wheels."
+      },
+      {
+        "id": "i-e:hike",
+        "pattern": "i-e",
+        "word": "hike",
+        "emoji": "🥾",
+        "sentence": "We hike along the path."
+      },
+      {
+        "id": "i-e:like",
+        "pattern": "i-e",
+        "word": "like",
+        "emoji": "❤️",
+        "sentence": "I like this book."
+      },
+      {
+        "id": "i-e:mike",
+        "pattern": "i-e",
+        "word": "mike",
+        "emoji": "🎤",
+        "sentence": "I speak into a mike."
+      },
+      {
+        "id": "i-e:dime",
+        "pattern": "i-e",
+        "word": "dime",
+        "emoji": "🪙",
+        "sentence": "A dime is a ten-cent coin."
+      },
+      {
+        "id": "i-e:lime",
+        "pattern": "i-e",
+        "word": "lime",
+        "emoji": "🍋‍🟩",
+        "sentence": "The lime tastes sour."
+      },
+      {
+        "id": "i-e:time",
+        "pattern": "i-e",
+        "word": "time",
+        "emoji": "🕒",
+        "sentence": "It is time to play."
+      },
+      {
+        "id": "i-e:dine",
+        "pattern": "i-e",
+        "word": "dine",
+        "emoji": "🍽️",
+        "sentence": "We dine together at the table."
+      },
+      {
+        "id": "i-e:pine",
+        "pattern": "i-e",
+        "word": "pine",
+        "emoji": "🌲",
+        "sentence": "The pine tree is tall."
+      },
+      {
+        "id": "i-e:wine",
+        "pattern": "i-e",
+        "word": "wine",
+        "emoji": "🍷",
+        "sentence": "Wine is a drink for grown-ups."
+      },
+      {
+        "id": "i-e:ripe",
+        "pattern": "i-e",
+        "word": "ripe",
+        "emoji": "🥭",
+        "sentence": "The ripe mango is sweet."
+      },
+      {
+        "id": "i-e:pipe",
+        "pattern": "i-e",
+        "word": "pipe",
+        "emoji": "🚰",
+        "sentence": "Water flows through the pipe."
+      },
+      {
+        "id": "i-e:wipe",
+        "pattern": "i-e",
+        "word": "wipe",
+        "emoji": "🧽",
+        "sentence": "Wipe the table with a cloth."
+      },
+      {
+        "id": "i-e:bite",
+        "pattern": "i-e",
+        "word": "bite",
+        "emoji": "🍎",
+        "sentence": "Take a small bite of the apple."
+      },
+      {
+        "id": "i-e:site",
+        "pattern": "i-e",
+        "word": "site",
+        "emoji": "🏗️",
+        "sentence": "This is the site for a new school."
+      },
+      {
+        "id": "i-e:size",
+        "pattern": "i-e",
+        "word": "size",
+        "emoji": "📏",
+        "sentence": "What size is this box?"
+      }
+    ],
+    "contrastPairs": [
+      [
+        "bit",
+        "bite"
+      ],
+      [
+        "rip",
+        "ripe"
+      ],
+      [
+        "pip",
+        "pipe"
+      ]
+    ]
+  },
+  {
+    "id": "ll-all",
+    "pattern": "all",
+    "topic": "double-letters",
+    "title": "ALL words",
+    "sound": "the ending in ball",
+    "sample": "ball",
+    "tip": "Two l letters usually make one /l/ sound. Listen to the vowel before ll. These words share the ending heard in ball.",
+    "color": "#138d79",
+    "questionTypes": [
+      "sound",
+      "pattern"
+    ],
+    "words": [
+      {
+        "id": "all:ball",
+        "pattern": "all",
+        "word": "ball",
+        "emoji": "⚽",
+        "sentence": "Kick the ball gently."
+      },
+      {
+        "id": "all:call",
+        "pattern": "all",
+        "word": "call",
+        "emoji": "📞",
+        "sentence": "I call my friend."
+      },
+      {
+        "id": "all:fall",
+        "pattern": "all",
+        "word": "fall",
+        "emoji": "🍂",
+        "sentence": "Leaves fall from the tree."
+      },
+      {
+        "id": "all:hall",
+        "pattern": "all",
+        "word": "hall",
+        "emoji": "🏫",
+        "sentence": "We meet in the school hall."
+      },
+      {
+        "id": "all:mall",
+        "pattern": "all",
+        "word": "mall",
+        "emoji": "🛍️",
+        "sentence": "The mall has many shops."
+      },
+      {
+        "id": "all:tall",
+        "pattern": "all",
+        "word": "tall",
+        "emoji": "🦒",
+        "sentence": "The giraffe is tall."
+      },
+      {
+        "id": "all:wall",
+        "pattern": "all",
+        "word": "wall",
+        "emoji": "🧱",
+        "sentence": "The picture hangs on the wall."
+      }
+    ]
+  },
+  {
+    "id": "ll-ell",
+    "pattern": "ell",
+    "topic": "double-letters",
+    "title": "ELL words",
+    "sound": "the ending in bell",
+    "sample": "bell",
+    "tip": "Read e with one /l/ sound at the end. Bell and well share the same ending sound.",
+    "color": "#138d79",
+    "questionTypes": [
+      "sound",
+      "pattern"
+    ],
+    "words": [
+      {
+        "id": "ell:bell",
+        "pattern": "ell",
+        "word": "bell",
+        "emoji": "🔔",
+        "sentence": "The bell rings."
+      },
+      {
+        "id": "ell:dell",
+        "pattern": "ell",
+        "word": "dell",
+        "emoji": "🏞️",
+        "sentence": "A dell is a small valley."
+      },
+      {
+        "id": "ell:fell",
+        "pattern": "ell",
+        "word": "fell",
+        "emoji": "🍂",
+        "sentence": "A leaf fell to the ground."
+      },
+      {
+        "id": "ell:hell",
+        "pattern": "ell",
+        "word": "hell",
+        "emoji": "📖",
+        "sentence": "The story calls an awful place hell."
+      },
+      {
+        "id": "ell:sell",
+        "pattern": "ell",
+        "word": "sell",
+        "emoji": "🛒",
+        "sentence": "The shop will sell fruit."
+      },
+      {
+        "id": "ell:well",
+        "pattern": "ell",
+        "word": "well",
+        "emoji": "🪣",
+        "sentence": "The well holds water."
+      }
+    ]
+  },
+  {
+    "id": "ll-ill",
+    "pattern": "ill",
+    "topic": "double-letters",
+    "title": "ILL words",
+    "sound": "the ending in hill",
+    "sample": "hill",
+    "tip": "Read short i and one /l/ sound. Here gill means the part a fish uses to breathe, with g as in go.",
+    "color": "#138d79",
+    "questionTypes": [
+      "sound",
+      "pattern"
+    ],
+    "words": [
+      {
+        "id": "ill:bill",
+        "pattern": "ill",
+        "word": "bill",
+        "emoji": "🧾",
+        "sentence": "We pay the bill at the shop."
+      },
+      {
+        "id": "ill:fill",
+        "pattern": "ill",
+        "word": "fill",
+        "emoji": "🪣",
+        "sentence": "Fill the bucket with water."
+      },
+      {
+        "id": "ill:gill",
+        "pattern": "ill",
+        "word": "gill",
+        "emoji": "🐟",
+        "sentence": "A fish uses each gill to breathe."
+      },
+      {
+        "id": "ill:hill",
+        "pattern": "ill",
+        "word": "hill",
+        "emoji": "⛰️",
+        "sentence": "We walk up the hill."
+      },
+      {
+        "id": "ill:mill",
+        "pattern": "ill",
+        "word": "mill",
+        "emoji": "🌾",
+        "sentence": "The mill grinds grain into flour."
+      },
+      {
+        "id": "ill:pill",
+        "pattern": "ill",
+        "word": "pill",
+        "emoji": "💊",
+        "sentence": "The doctor gave Mum a pill."
+      },
+      {
+        "id": "ill:till",
+        "pattern": "ill",
+        "word": "till",
+        "emoji": "🛒",
+        "sentence": "We pay at the shop till."
+      },
+      {
+        "id": "ill:will",
+        "pattern": "ill",
+        "word": "will",
+        "emoji": "📅",
+        "sentence": "We will play after lunch."
+      }
+    ]
+  },
+  {
+    "id": "ll-oll",
+    "pattern": "oll",
+    "topic": "double-letters",
+    "title": "OLL: Doll and Roll",
+    "sound": "the different endings in doll and roll",
+    "sample": "doll",
+    "tip": "The same letters can sound different: doll has short o; poll, roll and toll have long o. Doll does not rhyme with roll. Listen before reading.",
+    "color": "#138d79",
+    "questionTypes": [
+      "sound",
+      "pattern"
+    ],
+    "words": [
+      {
+        "id": "oll:doll",
+        "pattern": "oll",
+        "word": "doll",
+        "emoji": "🪆",
+        "sentence": "The doll has a blue dress."
+      },
+      {
+        "id": "oll:poll",
+        "pattern": "oll",
+        "word": "poll",
+        "emoji": "🗳️",
+        "sentence": "Our class poll asks which fruit we like."
+      },
+      {
+        "id": "oll:roll",
+        "pattern": "oll",
+        "word": "roll",
+        "emoji": "🛞",
+        "sentence": "The ball can roll down the slope."
+      },
+      {
+        "id": "oll:toll",
+        "pattern": "oll",
+        "word": "toll",
+        "emoji": "🛣️",
+        "sentence": "We pay a toll to use the bridge."
+      }
+    ],
+    "contrastPairs": [
+      [
+        "doll",
+        "roll"
+      ]
+    ]
+  },
+  {
+    "id": "ll-ull-u",
+    "pattern": "ull",
+    "topic": "double-letters",
+    "title": "ULL as in Dull",
+    "sound": "the ending in dull",
+    "sample": "dull",
+    "tip": "Dull, hull and gull use the short vowel heard in cup. The double l still makes one /l/ sound. Compare dull with full.",
+    "color": "#138d79",
+    "questionTypes": [
+      "sound",
+      "pattern"
+    ],
+    "words": [
+      {
+        "id": "ull:dull",
+        "pattern": "ull",
+        "word": "dull",
+        "emoji": "☁️",
+        "sentence": "The sky is dull and grey."
+      },
+      {
+        "id": "ull:hull",
+        "pattern": "ull",
+        "word": "hull",
+        "emoji": "⛵",
+        "sentence": "The hull is the body of a boat."
+      },
+      {
+        "id": "ull:gull",
+        "pattern": "ull",
+        "word": "gull",
+        "emoji": "🐦",
+        "sentence": "A gull flies over the sea."
+      }
+    ],
+    "pickerLabel": "As in dull",
+    "contrastPairs": [
+      [
+        "dull",
+        "full"
+      ]
+    ]
+  },
+  {
+    "id": "ll-ull-book",
+    "pattern": "ull",
+    "topic": "double-letters",
+    "title": "ULL as in Full",
+    "sound": "the ending in full",
+    "sample": "full",
+    "tip": "Bull, full and pull use the vowel heard in book. They do not rhyme with dull, hull and gull, even though the final letters are the same.",
+    "color": "#138d79",
+    "questionTypes": [
+      "sound",
+      "pattern"
+    ],
+    "words": [
+      {
+        "id": "ull:bull",
+        "pattern": "ull",
+        "word": "bull",
+        "emoji": "🐂",
+        "sentence": "The bull stands in the field."
+      },
+      {
+        "id": "ull:full",
+        "pattern": "ull",
+        "word": "full",
+        "emoji": "🪣",
+        "sentence": "The bucket is full of water."
+      },
+      {
+        "id": "ull:pull",
+        "pattern": "ull",
+        "word": "pull",
+        "emoji": "🚪",
+        "sentence": "Pull the door to open it."
+      }
+    ],
+    "pickerLabel": "As in full",
+    "contrastPairs": [
+      [
+        "full",
+        "dull"
+      ]
+    ]
+  },
+  {
+    "id": "ss",
+    "pattern": "ss",
+    "topic": "double-letters",
+    "title": "SS endings",
+    "sound": "one /s/ sound",
+    "sample": "hiss",
+    "tip": "Two s letters at the end usually make one /s/ sound. Listen to the vowel too: mess rhymes with less; kiss rhymes with miss; boss rhymes with loss.",
+    "color": "#138d79",
+    "questionTypes": [
+      "sound",
+      "pattern"
+    ],
+    "words": [
+      {
+        "id": "ss:less",
+        "pattern": "ss",
+        "word": "less",
+        "emoji": "➖",
+        "sentence": "This cup holds less water."
+      },
+      {
+        "id": "ss:mess",
+        "pattern": "ss",
+        "word": "mess",
+        "emoji": "🧸",
+        "sentence": "The toys made a mess."
+      },
+      {
+        "id": "ss:hiss",
+        "pattern": "ss",
+        "word": "hiss",
+        "emoji": "🐍",
+        "sentence": "A snake can hiss."
+      },
+      {
+        "id": "ss:kiss",
+        "pattern": "ss",
+        "word": "kiss",
+        "emoji": "😘",
+        "sentence": "Dad gives the baby a kiss."
+      },
+      {
+        "id": "ss:miss",
+        "pattern": "ss",
+        "word": "miss",
+        "emoji": "💛",
+        "sentence": "I miss my friend."
+      },
+      {
+        "id": "ss:boss",
+        "pattern": "ss",
+        "word": "boss",
+        "emoji": "🧑‍💼",
+        "sentence": "The boss helps the team at work."
+      },
+      {
+        "id": "ss:loss",
+        "pattern": "ss",
+        "word": "loss",
+        "emoji": "📉",
+        "sentence": "We talked about the loss of the game."
+      },
+      {
+        "id": "ss:moss",
+        "pattern": "ss",
+        "word": "moss",
+        "emoji": "🌿",
+        "sentence": "Green moss grows on the rock."
+      },
+      {
+        "id": "ss:toss",
+        "pattern": "ss",
+        "word": "toss",
+        "emoji": "🏀",
+        "sentence": "Toss the ball to me."
+      }
+    ]
+  }
+]);
+
   const readingSentences = [
     { id: "vowels-1", category: "vowels", text: "Keep the bowl of seeds in the box.", targets: ["bowl", "seeds"], emoji: "🥣🌱" },
     { id: "vowels-2", category: "vowels", text: "I can see a bee.", targets: ["see", "bee"], emoji: "👀🐝" },
@@ -560,6 +1323,126 @@
     { id: "ck-5", category: "ck", text: "I saw a duck in the pond.", targets: ["duck"], emoji: "🦆🌿" }
   ];
 
+  readingSentences.push(...[
+  {
+    "id": "magic-e-1",
+    "category": "magic-e",
+    "text": "We bake a cake for the game.",
+    "targets": [
+      "bake",
+      "cake",
+      "game"
+    ],
+    "emoji": "🧑‍🍳🎂🎲"
+  },
+  {
+    "id": "magic-e-2",
+    "category": "magic-e",
+    "text": "The tame lion has a pale mane.",
+    "targets": [
+      "tame",
+      "pale",
+      "mane"
+    ],
+    "emoji": "🦁"
+  },
+  {
+    "id": "magic-e-3",
+    "category": "magic-e",
+    "text": "I ride my bike by your side.",
+    "targets": [
+      "ride",
+      "bike",
+      "side"
+    ],
+    "emoji": "🚲"
+  },
+  {
+    "id": "magic-e-4",
+    "category": "magic-e",
+    "text": "It is time to wipe the pipe.",
+    "targets": [
+      "time",
+      "wipe",
+      "pipe"
+    ],
+    "emoji": "🕒🧽"
+  },
+  {
+    "id": "double-letters-1",
+    "category": "double-letters",
+    "text": "The tall wall is by the hall.",
+    "targets": [
+      "tall",
+      "wall",
+      "hall"
+    ],
+    "emoji": "🧱🏫"
+  },
+  {
+    "id": "double-letters-2",
+    "category": "double-letters",
+    "text": "The bell fell by the well.",
+    "targets": [
+      "bell",
+      "fell",
+      "well"
+    ],
+    "emoji": "🔔🪣"
+  },
+  {
+    "id": "double-letters-3",
+    "category": "double-letters",
+    "text": "The mill is on the hill.",
+    "targets": [
+      "mill",
+      "hill"
+    ],
+    "emoji": "🌾⛰️"
+  },
+  {
+    "id": "double-letters-4",
+    "category": "double-letters",
+    "text": "The doll sits still while the ball can roll.",
+    "targets": [
+      "doll",
+      "roll"
+    ],
+    "emoji": "🪆⚽"
+  },
+  {
+    "id": "double-letters-5",
+    "category": "double-letters",
+    "text": "The gull flies over the hull.",
+    "targets": [
+      "gull",
+      "hull"
+    ],
+    "emoji": "🐦⛵"
+  },
+  {
+    "id": "double-letters-6",
+    "category": "double-letters",
+    "text": "Pull the full bag by the bull.",
+    "targets": [
+      "Pull",
+      "full",
+      "bull"
+    ],
+    "emoji": "🧳🐂"
+  },
+  {
+    "id": "double-letters-7",
+    "category": "double-letters",
+    "text": "Toss the ball past the moss.",
+    "targets": [
+      "Toss",
+      "moss"
+    ],
+    "emoji": "🏀🌿"
+  }
+]);
+
   const articleWords = [
     { id: "article-kite", word: "kite", article: "A", emoji: "🪁" },
     { id: "article-elephant", word: "elephant", article: "An", emoji: "🐘" },
@@ -585,6 +1468,8 @@
 
   const topics = [
     { id: "vowels", label: "🌈 Long vowel sounds", readLabel: "🌈 Long vowels", description: "Two letters can team up to make one long vowel sound." },
+    { id: "magic-e", label: "✨ Magic e", readLabel: "✨ Magic e", description: "A silent final e can help a or i say its name. Read the vowel and final e together, even though another letter sits between them." },
+    { id: "double-letters", label: "🔠 LL & SS endings", readLabel: "🔠 LL & SS", description: "Read double l and double s endings. The two consonant letters usually make one sound; the vowel before them can change." },
     { id: "digraphs", label: "🧩 Vowel digraphs", readLabel: "🧩 Vowel digraphs", description: "Explore short and long oo, then practise oi, oy, ou, and ow as in cow." },
     { id: "sh-ph", label: "🐚 SH & PH digraphs", readLabel: "🐚 SH & PH", description: "Practise sh at the beginning and end of words, then learn how ph makes the /f/ sound." },
     { id: "ch-th-wh", label: "🐣 CH, TH & WH digraphs", readLabel: "🐣 CH, TH & WH", description: "Read ch at the beginning and end of words, try th as in thin and this, then wh as in wheel." },
@@ -738,18 +1623,30 @@
     window.speechSynthesis.speak(utterance);
   }
 
+  function patternRanges(item) {
+    const word = item.word.toLowerCase();
+    const pattern = item.pattern.toLowerCase();
+    if (/^[ai]-e$/.test(pattern)) {
+      // These CVCe cards highlight the vowel and silent e separately.
+      return new RegExp(`^[a-z]${pattern[0]}[a-z]e$`).test(word)
+        ? [[1, 1], [3, 1]] : [];
+    }
+    const index = word.indexOf(pattern);
+    return index < 0 ? [] : [[index, pattern.length]];
+  }
+
   function appendHighlightedWord(container, item, className = "english-big-word") {
     const word = item.word;
-    const matchIndex = word.toLowerCase().indexOf(item.pattern.toLowerCase());
+    const ranges = patternRanges(item);
     const wrapper = createElement("p", className);
     wrapper.style.setProperty("--group-color", item.group?.color ?? soundGroups.find((group) => groupPattern(group) === item.pattern)?.color ?? "#ee5675");
-    if (matchIndex < 0) {
-      wrapper.textContent = word;
-    } else {
-      wrapper.append(document.createTextNode(word.slice(0, matchIndex)));
-      wrapper.append(createElement("span", "english-highlight", word.slice(matchIndex, matchIndex + item.pattern.length)));
-      wrapper.append(document.createTextNode(word.slice(matchIndex + item.pattern.length)));
-    }
+    let position = 0;
+    ranges.forEach(([start, length]) => {
+      wrapper.append(document.createTextNode(word.slice(position, start)));
+      wrapper.append(createElement("span", "english-highlight", word.slice(start, start + length)));
+      position = start + length;
+    });
+    wrapper.append(document.createTextNode(word.slice(position)));
     container.append(wrapper);
     return wrapper;
   }
@@ -868,6 +1765,19 @@
       copy.append(soundClue);
     }
 
+    if (group.contrastPairs?.length) {
+      const comparisons = createElement("aside", "english-sound-comparisons");
+      comparisons.append(createElement("strong", "", "Compare the sounds"));
+      const pairs = createElement("div", "english-comparison-pairs");
+      group.contrastPairs.forEach(([first, second]) => {
+        const button = createButton("english-sound-clue-button", `🔊 ${first} → ${second}`, () => speakText(`${first}. ${second}.`, 0.62));
+        button.setAttribute("aria-label", `Hear ${first}, then ${second}`);
+        pairs.append(button);
+      });
+      comparisons.append(pairs);
+      copy.append(comparisons);
+    }
+
     const actions = createElement("div", "english-card-actions");
     if (!pictureRevealed) {
       actions.append(createButton("english-secondary-button english-reveal-picture-button", "I read it — show picture", () => {
@@ -926,8 +1836,11 @@
   }
 
   function blankWord(item) {
-    const index = item.word.toLowerCase().indexOf(item.pattern.toLowerCase());
-    return `${item.word.slice(0, index)}${"_".repeat(item.pattern.length)}${item.word.slice(index + item.pattern.length)}`;
+    const letters = [...item.word];
+    patternRanges(item).forEach(([start, length]) => {
+      for (let index = start; index < start + length; index += 1) letters[index] = "_";
+    });
+    return letters.join("");
   }
 
   function blankSentence(item) {
@@ -936,10 +1849,13 @@
   }
 
   function createWordChoices(target) {
+    // A listening question must not offer two spellings of the same sound.
+    const homophones = [["sail", "sale"], ["tail", "tale"], ["pail", "pale"], ["see", "sea"]];
+    const sameSound = homophones.find((words) => words.includes(target.word)) ?? [target.word];
     const sameGroup = target.group.words
-      .filter((item) => item.word !== target.word)
+      .filter((item) => !sameSound.includes(item.word))
       .map((item) => ({ ...item, group: target.group }));
-    const otherWords = allWords.filter((item) => item.word !== target.word);
+    const otherWords = allWords.filter((item) => !sameSound.includes(item.word));
     const distractors = uniqueRandom([...sameGroup, ...shuffle(otherWords)], 3, (item) => item.word);
     return shuffle([target.word, ...distractors.map((item) => item.word)]);
   }
@@ -981,7 +1897,8 @@
         kind: "Find the missing sound",
         clue: blankWord(target),
         clueType: "word",
-        prompt: "Which letter team completes this word?",
+        spokenClue: target.word,
+        prompt: "Hear the word first. Which letters fill its gaps?",
         answer: target.pattern,
         choices: createPatternChoices(target)
       };
@@ -1030,6 +1947,15 @@
       clue.textContent = question.clue;
     }
     card.append(clue, createElement("p", "english-question-prompt", question.prompt));
+    if (question.spokenClue) {
+      card.append(createButton("english-secondary-button english-pattern-listen", "🔊 Hear the mystery word", () => speakText(question.spokenClue, 0.64)));
+    }
+    if (question.spokenClue || question.clueType === "listen") {
+      const parentCue = createElement("details", "english-parent-cue");
+      parentCue.append(createElement("summary", "", "Parent help: word to read aloud"));
+      parentCue.append(createElement("p", "", `Say “${question.target.word}”. ${question.target.sentence}`));
+      card.append(parentCue);
+    }
 
     const choices = createElement("div", "english-choice-grid");
     const feedback = createElement("p", "english-feedback");
@@ -1442,7 +2368,7 @@
       group.words.forEach((item) => {
         if (seenIds.has(item.id)) errors.push(`Duplicate English word: ${item.id}`);
         if (item.pattern !== groupPattern(group)) errors.push(`${item.word} has the wrong pattern for ${group.id}`);
-        if (!item.word.includes(item.pattern)) errors.push(`${item.word} does not contain ${item.pattern}`);
+        if (!patternRanges(item).length) errors.push(`${item.word} does not match ${item.pattern}`);
         if (!item.sentence.toLowerCase().includes(item.word.toLowerCase())) errors.push(`Sentence does not include ${item.word}`);
         seenIds.add(item.id);
       });

@@ -11,7 +11,7 @@ The installation page displays the existing Learning artwork without loading
 lesson code or saved progress. Apple icons and the manifest use relative
 paths so installation works at the GitHub Pages project path as well as
 locally. PNG icons are opaque, and conventional Apple filenames provide
-fallbacks. The offline shell is version 9; activation replaces older Learning
+fallbacks. The offline shell is version 10; activation replaces older Learning
 caches while keeping saved progress and unrelated caches.
 
 The dependency-free learning app and worksheet library from the original DPS
@@ -34,6 +34,14 @@ including **bath**, **path**, **tooth**, **teeth**, **thumb**, **three**, **this
 **that**, **mother** and **father**, plus six reading sentences. Each group has
 its own pronunciation tip. The buzzing-TH group uses listening and missing-letter
 questions so pronouns do not produce ambiguous picture or sentence answers.
+
+The **Magic e** and **LL & SS endings** topics add 81 word cards and eleven
+reading sentences. Magic e highlights the vowel and silent final e separately;
+paired words such as **cap → cape** help children hear the change. LL/SS tips
+explain one consonant sound and distinguish **doll/roll** and **dull/full**.
+Missing-letter questions have a spoken target and a collapsed parent cue, and
+listening choices avoid equally valid homophones such as **sale/sail**. The
+English bank now has 36 groups, 296 words and 46 reading sentences.
 
 ```bash
 npm run dev
