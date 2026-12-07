@@ -11,7 +11,7 @@ The installation page displays the existing Learning artwork without loading
 lesson code or saved progress. Apple icons and the manifest use relative
 paths so installation works at the GitHub Pages project path as well as
 locally. PNG icons are opaque, and conventional Apple filenames provide
-fallbacks. The offline shell is version 10; activation replaces older Learning
+fallbacks. The offline shell is version 11; activation replaces older Learning
 caches while keeping saved progress and unrelated caches.
 
 The dependency-free learning app and worksheet library from the original DPS
@@ -42,6 +42,27 @@ explain one consonant sound and distinguish **doll/roll** and **dull/full**.
 Missing-letter questions have a spoken target and a collapsed parent cue, and
 listening choices avoid equally valid homophones such as **sale/sail**. The
 English bank now has 36 groups, 296 words and 46 reading sentences.
+
+## Basic Reading Words dictation
+
+Open **Dictation · 11 Dec**, or use the [direct lesson link](https://vinayvinkumar.github.io/raghav-learning/#dictation), for the 11 December 2026 practice.
+All 30 words from the supplied list retain their original order, spelling
+and capitalization, including **colour**. Three sets of ten offer large
+word cards, word/letter/sentence audio and original spelling tips.
+
+In **Try dictation**, words are shuffled and answers stay hidden while the
+learner writes on paper. Reveal the answer and mark **Spelled correctly**
+or **Practise again**. Optional typed spelling accepts either case and
+ignores surrounding spaces; it requires the worksheet spelling. Each round
+shows its results and can retry just the missed words. **All 30 words**
+keeps the full list handy, and the parent guide suggests short daily sessions.
+
+Checked results use a separate browser-local progress key. Existing English
+stars are preserved; listening and revealing do not earn dictation credit.
+The three dictation browser files are included in the Pages build and offline
+shell. The source photograph is not published. Audio uses the installed
+English device voice; a collapsed parent cue supports spoken dictation when
+audio is unavailable.
 
 ```bash
 npm run dev

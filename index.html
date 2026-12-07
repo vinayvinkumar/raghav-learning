@@ -16,6 +16,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./english-module.css?v=20261122-1">
+  <link rel="stylesheet" href="./dictation-module.css?v=20261207-1">
   <style>
     :root {
       --ink: #17324d;
@@ -52,7 +53,7 @@
 
     .tabs {
       display: grid;
-      grid-template-columns: repeat(6, minmax(0, 1fr));
+      grid-template-columns: repeat(7, minmax(0, 1fr));
       gap: 10px;
       margin-bottom: 18px;
     }
@@ -82,6 +83,7 @@
 
     .topbar {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 20px;
@@ -1250,6 +1252,7 @@
 
     <div class="tabs" role="tablist" aria-label="Choose an activity">
       <button class="tab-button is-active" id="tabEnglish" type="button" role="tab" aria-selected="true" aria-controls="panelEnglish">English Lessons</button>
+      <button class="tab-button" id="tabDictation" type="button" role="tab" aria-selected="false" aria-controls="panelDictation">Dictation · 11 Dec</button>
       <button class="tab-button" id="tabNumbers" type="button" role="tab" aria-selected="false" aria-controls="panelNumbers">Numbers</button>
       <button class="tab-button" id="tabWeight" type="button" role="tab" aria-selected="false" aria-controls="panelWeight">Heavy &amp; Light</button>
       <button class="tab-button" id="tabSize" type="button" role="tab" aria-selected="false" aria-controls="panelSize">Big &amp; Small</button>
@@ -1392,6 +1395,49 @@
       </section>
     </div>
 
+    <div class="tab-panel is-hidden" id="panelDictation" role="tabpanel" aria-labelledby="tabDictation" hidden>
+      <section class="dictation-shell" aria-labelledby="dictationTitle">
+        <header class="dictation-hero">
+          <div>
+            <p class="dictation-kicker">Basic Reading Words · 30 words</p>
+            <h2 id="dictationTitle">Let’s get ready for dictation!</h2>
+            <p>Learn a little set, say each word, then write it from memory.</p>
+          </div>
+          <div class="dictation-date"><strong>11 Dec</strong><span>2026 · Dictation day</span></div>
+        </header>
+        <div class="dictation-progress">
+          <p id="dictationProgress" aria-live="polite">0 / 30 spelled correctly</p>
+          <div class="dictation-progress-track" aria-hidden="true"><div class="dictation-progress-fill" id="dictationProgressFill"></div></div>
+        </div>
+        <nav class="dictation-modes" aria-label="Dictation activities">
+          <button class="dictation-button is-active" type="button" data-dictation-mode="learn" aria-pressed="true">Learn words</button>
+          <button class="dictation-button" type="button" data-dictation-mode="dictate" aria-pressed="false">Try dictation</button>
+          <button class="dictation-button" type="button" data-dictation-mode="list" aria-pressed="false">All 30 words</button>
+        </nav>
+        <nav class="dictation-sets" id="dictationSets" aria-label="Choose a word set">
+          <button class="dictation-button is-active" type="button" data-dictation-set="1" aria-pressed="true">Set 1 · Words 1–10</button>
+          <button class="dictation-button" type="button" data-dictation-set="2" aria-pressed="false">Set 2 · Words 11–20</button>
+          <button class="dictation-button" type="button" data-dictation-set="3" aria-pressed="false">Set 3 · Words 21–30</button>
+          <button class="dictation-button" type="button" data-dictation-set="all" aria-pressed="false">Mix all 30</button>
+          <button class="dictation-button" type="button" data-dictation-set="retry" aria-pressed="false">Tricky words</button>
+        </nav>
+        <div id="dictationStage"></div>
+        <details class="dictation-guide">
+          <summary>A short coaching plan for 7–11 December</summary>
+          <ol>
+            <li><strong>7 December:</strong> learn Set 1. Look, say, cover, write and check.</li>
+            <li><strong>8 December:</strong> learn Set 2, then revisit tricky words from Set 1.</li>
+            <li><strong>9 December:</strong> learn Set 3, then revisit any tricky words.</li>
+            <li><strong>10 December:</strong> mix all 30 in dictation. Take a break between sets of ten.</li>
+            <li><strong>11 December:</strong> do a short, calm revision before school.</li>
+          </ol>
+          <p>Keep sessions to about ten minutes. Say the word clearly, let him repeat it, and give him time to write. After checking, say the letters together and retry tricky words.</p>
+          <p>The question words What–How use capitals on the sheet. They can use small letters inside sentences. This lesson keeps the sheet’s spelling, including <strong>colour</strong>. Here <strong>read</strong> sounds like “reed”, as in “Read a book”.</p>
+          <p>Progress records the latest checked spelling for each word and stays in this browser. Hearing or revealing a word does not mark it correct.</p>
+        </details>
+      </section>
+    </div>
+
     <div class="tab-panel is-hidden" id="panelNumbers" role="tabpanel" aria-labelledby="tabNumbers" hidden>
     <section class="numbers-section" aria-labelledby="numbersTitle">
       <header class="numbers-header">
@@ -1483,6 +1529,8 @@
   </main>
 
   <script src="./english-module.js?v=20261122-1"></script>
+  <script src="./dictation-data.js?v=20261207-1"></script>
+  <script src="./dictation-module.js?v=20261207-1"></script>
   <script>
     const words = [
       { word: "band", ending: "nd", photo: "music band performing", example: "The band plays music." },
@@ -1642,6 +1690,8 @@
       revisionPreviousButton: document.querySelector("#revisionPreviousButton"),
       revisionNextButton: document.querySelector("#revisionNextButton"),
       tabEnglish: document.querySelector("#tabEnglish"),
+      tabDictation: document.querySelector("#tabDictation"),
+      panelDictation: document.querySelector("#panelDictation"),
       tabNumbers: document.querySelector("#tabNumbers"),
       panelEnglish: document.querySelector("#panelEnglish"),
       wordFamiliesStage: document.querySelector("#wordFamiliesStage"),
@@ -2395,6 +2445,7 @@ function generateNumberPuzzles() {
 
     const tabConfig = {
       english: { tab: elements.tabEnglish, panel: elements.panelEnglish },
+      dictation: { tab: elements.tabDictation, panel: elements.panelDictation },
       numbers: { tab: elements.tabNumbers, panel: elements.panelNumbers },
       weight: { tab: elements.tabWeight, panel: elements.panelWeight },
       size: { tab: elements.tabSize, panel: elements.panelSize },
@@ -2403,6 +2454,7 @@ function generateNumberPuzzles() {
     };
 
     function switchTab(tab) {
+      window.speechSynthesis?.cancel();
       activeTab = tab;
       Object.entries(tabConfig).forEach(([name, { tab: button, panel }]) => {
         const active = name === tab;
@@ -2412,6 +2464,7 @@ function generateNumberPuzzles() {
         panel.hidden = !active;
       });
       if (tab === "english") window.englishLearning?.activate();
+      else if (tab === "dictation") window.dictationLearning?.activate();
       else elements.progressLabel.textContent = "Choose an activity";
     }
 
@@ -2427,6 +2480,7 @@ function generateNumberPuzzles() {
     elements.numbersPreviousButton.addEventListener("click", () => moveNumber(-1));
     elements.numbersNextButton.addEventListener("click", () => moveNumber(1));
     elements.tabEnglish.addEventListener("click", () => switchTab("english"));
+    elements.tabDictation.addEventListener("click", () => switchTab("dictation"));
     elements.tabNumbers.addEventListener("click", () => switchTab("numbers"));
     elements.tabWeight.addEventListener("click", () => switchTab("weight"));
     elements.tabSize.addEventListener("click", () => switchTab("size"));
@@ -2482,7 +2536,10 @@ function generateNumberPuzzles() {
     renderChoosePuzzle("size");
     renderChoosePuzzle("shapes");
     startQuiz();
-    switchTab("english");
+    switchTab(window.location.hash === "#dictation" ? "dictation" : "english");
+    window.addEventListener("hashchange", () => {
+      if (window.location.hash === "#dictation") switchTab("dictation");
+    });
 
   </script>
   <script>

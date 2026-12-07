@@ -8,6 +8,8 @@ on:
       - "index.html"
       - "english-module.css"
       - "english-module.js"
+      - "dictation-*.js"
+      - "dictation-module.css"
       - "manifest.webmanifest"
       - "service-worker.js"
       - "icons/**"

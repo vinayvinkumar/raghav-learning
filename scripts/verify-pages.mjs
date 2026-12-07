@@ -29,8 +29,11 @@ for (const reference of localReferences) {
   await access(assetPath);
 }
 
-for (const filename of [".nojekyll", "english-module.css", "english-module.js", "service-worker.js"]) {
+for (const filename of [".nojekyll", "english-module.css", "english-module.js", "dictation-data.js", "dictation-module.js", "dictation-module.css", "service-worker.js"]) {
   await access(resolve(outputDirectory, filename));
+}
+for (const reference of localReferences.filter(reference => /\.(?:js|css)(?:\?|$)/.test(reference))) {
+  if (!serviceWorker.includes(reference)) throw new Error(`Lesson asset is missing from the offline shell: ${reference}`);
 }
 
 if (manifest.display !== "standalone" || manifest.start_url !== "./" || manifest.scope !== "./") {
