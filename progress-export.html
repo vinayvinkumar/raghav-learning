@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6fa">
+  <title>Back up Learning progress</title>
+  <link rel="icon" type="image/png" href="./favicon.png">
+  <link rel="stylesheet" href="./progress-transfer.css">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f5f6fa; color: #191927; font-family: Inter, system-ui, sans-serif; }
+    main { max-width: 800px; margin: 0 auto; padding: 28px 16px; }
+    .back-link { display: inline-block; margin-bottom: 24px; color: #5141ca; font-weight: 700; line-height: 1.6; }
+    .intro { margin: 0 0 24px; line-height: 1.7; }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back-link" href="./">← Back to Learning</a>
+    <p class="intro">Open this page in the same browser or installed app where the learning progress was saved. Download a backup, then choose that file in the new Learning app.</p>
+    <div id="parentStage" data-transfer-mode="export"></div>
+  </main>
+  <script src="./progress-transfer.js"></script>
+</body>
+</html>

@@ -6,6 +6,9 @@ const appRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const outputDirectory = join(appRoot, "dist");
 const publishedFiles = [
   "index.html",
+  "progress-export.html",
+  "progress-transfer.css",
+  "progress-transfer.js",
   "install.html",
   "favicon.png",
   "apple-touch-icon.png",

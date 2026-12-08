@@ -1,8 +1,11 @@
 const CACHE_PREFIX = "raghav-learning-";
-const CACHE_NAME = `${CACHE_PREFIX}shell-v11`;
+const CACHE_NAME = `${CACHE_PREFIX}shell-v11-backup`;
 const APP_SHELL = [
   "./",
   "./index.html",
+  "./progress-export.html",
+  "./progress-transfer.css",
+  "./progress-transfer.js",
   "./install.html",
   "./favicon.png",
   "./apple-touch-icon.png",
